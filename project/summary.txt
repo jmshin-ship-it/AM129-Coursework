@@ -1,0 +1,10 @@
+Project Topic Summary:
+This project investigates the Fermi–Pasta–Ulam–Tsingou (FPUT) problem, a famous numerical experiment that studies how energy moves between nonlinear coupled oscillators. Although the system is nonlinear, it surprisingly fails to thermalize, instead showing near-recurrences of its initial state. The project will explore this phenomenon through numerical simulation of the α-FPUT chain.
+
+Planned Actions:
+1. Study the provided FPUT problem description and understand the governing equations.
+2. Download the starter code and place it into project/code.
+3. Implement numerical integration (Velocity Verlet or Runge–Kutta) for the oscillator chain.
+4. Run simulations for different nonlinear parameters and initial conditions.
+5. Plot and analyze the energy distribution and recurrence behavior.
+6. Prepare project report and video demonstration.
