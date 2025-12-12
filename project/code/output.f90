@@ -31,4 +31,28 @@ contains
     close(unit)
   end subroutine append_time_history
 
+  subroutine append_state(fileName, t, x, nMasses)
+    use utility, only: fp
+    implicit none
+    character(len=*), intent(in) :: fileName
+    real(fp), intent(in) :: t
+    real(fp), intent(in) :: x(:)
+    integer,   intent(in) :: nMasses
+
+    integer :: i
+    integer :: unit
+
+    unit = 50
+    open(unit=unit, file=fileName, status='unknown', position='append')
+
+    write(unit, '(F15.8, 1X)', advance='no') t
+    do i = 1, nMasses
+       write(unit, '(F15.8, 1X)', advance='no') x(i)
+    end do
+    write(unit,*)   ! newline
+
+    close(unit)
+  end subroutine append_state
+
+
 end module output_mod
