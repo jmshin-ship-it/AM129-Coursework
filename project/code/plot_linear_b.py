@@ -62,4 +62,6 @@ for row_idx, run in enumerate(runs):
 axes[0, 0].legend(loc="best")
 
 plt.tight_layout()
-plt.show()
+plt.savefig("../report/figures/linear_b.png", dpi=300)
+plt.close()
+print("Saved linear_b.png")
